@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>От ларька до сети</title>
+  <meta name="description" content="Игра про магазин: закупки, продажи, учёт, автоматизация и адаптивный прогноз спроса">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛖</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="logo">🛖</span><span class="title">От ларька до сети</span>
+        <span class="pill" id="day">День 1</span><span class="pill stage" id="stage">Ларёк</span></div>
+      <div class="day-actions">
+        <button class="btn primary" data-action="run-day" title="Покупатели → расходы → обучение → автоматизация">▶ Провести день</button>
+        <button class="btn" data-action="run-days" data-n="7">⏩ 7 дней</button>
+        <button class="btn" data-action="run-days" data-n="30">⏩ 30 дней</button>
+        <button class="btn" data-action="run-days-custom" title="Своё число дней">⏩ N</button>
+        <button class="btn ghost" data-action="demo" title="Загрузить демо-игру">🎬</button>
+        <button class="btn ghost" data-action="new-game" title="Начать заново">↺</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Ключевые показатели"></section>
+  <nav class="tabs" id="tabs"></nav>
+  <main><div class="view" id="view"></div>
+    <p class="muted" style="font-size:12px;margin-top:10px"><span id="storage-note"></span> · прогресс сохраняется автоматически · <a href="tests/tests.html">тесты логики</a></p>
+  </main>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/rng.js"></script>
+  <script src="js/adaptation.js"></script>
+  <script src="js/automation.js"></script>
+  <script src="js/ledger.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui/app.js"></script>
+  <script src="js/ui/views.js"></script>
+  <script>Shop.UI.start();</script>
+</body>
+</html>
