@@ -5,6 +5,8 @@
 
 Тестовое задание №5 «От ларька до торговой сети».
 
+**▶ Играть онлайн:** https://sergeilpanov.github.io/stall-to-chain/ · [демо на 24 дня](https://sergeilpanov.github.io/stall-to-chain/?demo=24) · [тесты](https://sergeilpanov.github.io/stall-to-chain/tests/tests.html)
+
 ![Мир игры](docs/screenshots/01-world.jpg)
 
 ## Запуск
